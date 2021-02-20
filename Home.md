@@ -11,6 +11,10 @@ the main goal in taking the tec1 further has been to boot a forth system. to tha
 ## Literature Review
 
 ## Observe and Question 
+the tec1 adressing is controlled by A13, A12, A11, driving a 8 port decoder 74-138. 
+
+from this 000-111 gives a range of 800-3800 of 2k rams = 14k336. 
+
 
 ## Theory - Testable
 
