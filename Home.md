@@ -22,9 +22,13 @@ from this 000-111 gives a range of 800-3800 of 2k rams = 14k336 max. the bottom 
 put rom-A11 on bus, add some gates to address 2k as 4k blocks. this will allow a simple forth to boot
 
 ## Method 
-Craig Hart
-badge icon
-Stephen Justin in that case there is another approach. Leave the '138 wired as is. take an AND gate and hook Y0 and Y1 from the 138 to it. The output of this gate is your ROM /CS. Y2 becomes your RAM /CS and your RAM starts at 0x1000. If you need a second 2K chip, wire it's /CS to Y3 output of the '138.
+Craig Hart; "in that case there is another approach. 
+* Leave the '138 wired as is. 
+* take an AND gate and hook Y0 and Y1 from the 138 to it. 
+* The output of this gate is your ROM /CS. 
+* Y2 becomes your RAM /CS 
+* and your RAM starts at 0x1000. 
+* If you need a second 2K chip, wire it's /CS to Y3 output of the '138."
 
 
 ## Report, figures, tables
