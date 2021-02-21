@@ -11,8 +11,7 @@ the main goal in taking the tec1 further has been to boot a forth system. to tha
 ## Literature Review
 
 ## Observe and Question 
-the 4k rom has been tied to 2k, it can be freed to full 4k by putting A11 back on the bus. 
-
+the 4k rom has been split into 2x 2k, it can be combined back into 4k by putting rom-A11 back on the bus. 
 
 ## Theory - Testable
 the tec1 adressing is controlled by A13, A12, A11, driving a 8 port decoder 74-138. 
@@ -20,9 +19,13 @@ the tec1 adressing is controlled by A13, A12, A11, driving a 8 port decoder 74-1
 from this 000-111 gives a range of 800-3800 of 2k rams = 14k336 max. the bottom 0000h-7FFh = 4k but as A11-rom is not on the A-bus A10-0 gives 2k of ther rom, switching A11 from logic 0-1 choses high or low 2k.
 
 ## Prediction
-put rom A11 on bus, add some gates to address 2k as 4k blocks. this will allow a simple forth to boot
+put rom-A11 on bus, add some gates to address 2k as 4k blocks. this will allow a simple forth to boot
 
 ## Method 
+Craig Hart
+badge icon
+Stephen Justin in that case there is another approach. Leave the '138 wired as is. take an AND gate and hook Y0 and Y1 from the 138 to it. The output of this gate is your ROM /CS. Y2 becomes your RAM /CS and your RAM starts at 0x1000. If you need a second 2K chip, wire it's /CS to Y3 output of the '138.
+
 
 ## Report, figures, tables
 
