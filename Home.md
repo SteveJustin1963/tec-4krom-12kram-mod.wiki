@@ -44,6 +44,8 @@ Craig Hart; "in that case there is another approach.
 ## Acknowledgements
 
 ## References
+https://github.com/SteveJustin1963/tec-BOOKS/blob/master/TE/Mag/talking_electronics_12.pdf
+
 
 ## Iterate, new hypotheses or predictions
 
