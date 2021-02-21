@@ -11,14 +11,16 @@ the main goal in taking the tec1 further has been to boot a forth system. to tha
 ## Literature Review
 
 ## Observe and Question 
+the 4k rom has been tied to 2k, it can be freed to full 4k by putting A11 back on the bus. 
+
+
+## Theory - Testable
 the tec1 adressing is controlled by A13, A12, A11, driving a 8 port decoder 74-138. 
 
 from this 000-111 gives a range of 800-3800 of 2k rams = 14k336 max. the bottom 0000h-7FFh = 4k but as A11-rom is not on the A-bus A10-0 gives 2k of ther rom, switching A11 from logic 0-1 choses high or low 2k.
 
-
-## Theory - Testable
-
 ## Prediction
+put rom A11 on bus, add some gates to address 2k as 4k blocks. this will allow a simple forth to boot
 
 ## Method 
 
