@@ -9,6 +9,8 @@ this is sufficent to boot a monitor but implactle for more sophisticated os code
 the main goal in taking the tec1 further has been to boot a forth system. to that end at least a 4k rom is need, more is better and also as needed address more ram, but for now 14k is enough.
 
 ## Literature Review
+TE-12-28
+
 
 ## Observe and Question 
 the 4k rom has been split into 2x 2k, it can be combined back into 4k by putting rom-A11 back on the bus. 
