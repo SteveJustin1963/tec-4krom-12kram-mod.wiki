@@ -8,6 +8,8 @@ the ram expands to max of 14k.
 this is sufficent to boot a monitor but implactle for more sophisticated os code.
 the main goal in taking the tec1 further has been to boot a forth system. to that end at least a 4k rom is need, more is better and also as needed address more ram, but for now 14k is enough.
 
+
+
 ## Literature Review
 TE-12-28
 
@@ -34,6 +36,7 @@ Craig Hart; "in that case there is another approach.
 
 
 ## Report, figures, tables
+https://easyeda.com/editor#id=ca7f0e34e8fe4a03bffd24e4f2ac7bdb
 
 ## Results
 
