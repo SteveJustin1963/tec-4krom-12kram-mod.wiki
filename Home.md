@@ -53,4 +53,7 @@ https://github.com/SteveJustin1963/tec-BOOKS/blob/master/TE/Mag/talking_electron
 
 ## Iterate, new hypotheses or predictions
 
+
+
 ## Journal
+redesign tec-apus with 4krom/ram stack
