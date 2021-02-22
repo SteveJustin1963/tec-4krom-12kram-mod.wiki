@@ -57,3 +57,4 @@ https://github.com/SteveJustin1963/tec-BOOKS/blob/master/TE/Mag/talking_electron
 
 ## Journal
 redesign tec-apus with 4krom/ram stack
+maybe add sio or io as well
