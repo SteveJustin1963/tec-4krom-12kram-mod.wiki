@@ -16,6 +16,8 @@ TE-12-28
 
 ## Observe and Question 
 the 4k rom has been split into 2x 2k, it can be combined back into 4k by putting rom-A11 back on the bus. 
+now we can shrink forth into 4k and boot
+
 
 ## Theory - Testable
 the tec1 adressing is controlled by A13, A12, A11, driving a 8 port decoder 74-138. 
